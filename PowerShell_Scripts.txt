@@ -1,0 +1,7 @@
+Create Python environment: python -m venv .venv
+Activate Python environment: .venv\Scripts\activate
+Powershell Execution policy for Current User: Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+Powershell Execution policy for current session: Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+Install Core Libraries: pip install pandas numpy statsmodels ib_insync python-dotenv
+Save the exact library versions: pip freeze > requirements.txt
+
